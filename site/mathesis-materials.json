@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "luo-mccullough-tsikalas-pseudo-pick-quotient",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/luo-mccullough-tsikalas-pseudo-pick-quotient",
-  "site_url": "https://papers.trureturing.org/luo-mccullough-tsikalas-pseudo-pick-quotient/",
   "doi": "10.5281/zenodo.24488320",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/luo-mccullough-tsikalas-pseudo-pick-quotient",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/luo-mccullough-tsikalas-pseudo-pick-quotient/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "luo-mccullough-tsikalas-pseudo-pick-quotient"
 }
